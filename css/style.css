@@ -42,7 +42,8 @@ body {
 
 .multi-step-form-wrap h3 {
   font-size: 16px;
-  font-weight: 400;
+  font-weight: 300;
+  color: rgba(48, 61, 95, 1);
 }
 
 .multi-step-form-wrap .stepper {
