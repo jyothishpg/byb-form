@@ -99,6 +99,7 @@ body {
   margin-top: 10px;
   position: absolute;
   color: #d9d6ff;
+  width: 100%;
 }
 
 .multi-step-form-wrap .form-step {
