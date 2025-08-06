@@ -460,3 +460,63 @@ color: rgba(48, 61, 95, 0.6);
   background: transparent url(../images/date.png) no-repeat 98%;
   background-size: 14px;
 }
+@media (max-width: 1024px) {
+  .multi-step-form-wrap {
+    width: 70%;
+}
+}
+@media (max-width: 999px) {
+  .multi-step-form-wrap {
+    width: 65%;
+}
+}
+@media (max-width: 768px) {
+  .logo-form {
+    position: static;
+    margin: 20px;
+  }
+  .footer-form {
+    position: static;
+    margin: 20px;
+    text-align: right;
+  }
+  .multi-step-form-wrap {
+    width: 95%;
+  }
+  .multi-step-form-wrap .step-item {
+    width: 80px;
+  }
+  .seperator-line {
+    width: 100%;
+}
+.radio-group .radio-label {
+  padding: 6px 6px;
+  font-size: 10px !important;
+}
+.multi-step-form-wrap {
+  padding: 20px 20px;
+}
+.multi-step-form-wrap .step-line {
+  margin: 0px 0px;
+}
+.row-selection {
+  padding-right: 1rem;
+  padding-top: 1rem;
+  margin-bottom: 1rem;
+  padding-left: 1rem;
+}
+.verify-wrap {
+  width: 95%;
+  height: auto;
+  position: static;
+  transform: translate(0, 0);
+  margin: 2.5%;
+}
+.get-started-wrap {
+  width: 95%;
+  height: auto;
+  position: static;
+  transform: translate(0%, 0%);
+  margin: 2.5%;
+}
+}
