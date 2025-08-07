@@ -92,12 +92,21 @@ document.addEventListener("DOMContentLoaded", function () {
     const motherDiv = document.getElementById("mothers-details");
     const fatherDiv = document.getElementById("fathers-details");
   
+    const primaryMother = document.getElementById("primary-mother");
+    const primaryFather = document.getElementById("primary-father");
+  
     if (motherRadio.checked) {
       motherDiv.classList.add("active");
       fatherDiv.classList.remove("active");
+  
+      primaryMother.style.display = "inline-block";
+      primaryFather.style.display = "none";
     } else if (fatherRadio.checked) {
       fatherDiv.classList.add("active");
       motherDiv.classList.remove("active");
+  
+      primaryFather.style.display = "inline-block";
+      primaryMother.style.display = "none";
     }
   }
   const elem = document.getElementById('my-datepicker');
@@ -105,3 +114,8 @@ document.addEventListener("DOMContentLoaded", function () {
     format: 'dd/mm/yyyy',
     autohide: true
   });
+  function toggleTextarea() {
+    const checkbox = document.getElementById("allergy");
+    const textareaRow = document.getElementById("allergy-details");
+    textareaRow.style.display = checkbox.checked ? "block" : "none";
+  }

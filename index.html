@@ -173,10 +173,17 @@
           <div class="row">
             <div class="col-lg-12">
               <div class="form-check">
-                <input class="form-check-input" type="checkbox" value="" id="allergy">
+                <input class="form-check-input" type="checkbox" value=""  id="allergy" onchange="toggleTextarea()">
                 <label class="form-check-label" for="allergy">
                   Is there any allergies for the student
                 </label>
+              </div>
+            </div>
+          </div>
+          <div class="row" id="allergy-details" style="display: none;">
+            <div class="col-lg-12">
+              <div class="form-group">
+                <textarea class="form-control" rows="4" placeholder="Please specify the allergies"></textarea>
               </div>
             </div>
           </div>
@@ -362,9 +369,9 @@
                     </div>
                   </div>
                 </div>
-                <div class="col-lg-6 d-flex align-items-end justify-content-end">
+                <div class="col-lg-6 d-flex align-items-end justify-content-end" >
                   <div class="text-end  form-group">
-                    <div class="badge badge-primary badge-custom">Primary</div>
+                    <div class="badge badge-primary badge-custom" id="primary-father">Primary</div>
                   </div>
                 </div>
               </div>
@@ -404,6 +411,11 @@
                       <span class="input-group-text" id="basic-addon1">+971</span>
                       <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
                     </div>
+                  </div>
+                </div>
+                <div class="col-lg-6 d-flex align-items-end justify-content-end">
+                  <div class="text-end  form-group">
+                    <div class="badge badge-primary badge-custom" id="primary-mother" style="display: none;">Primary</div>
                   </div>
                 </div>
               </div>
